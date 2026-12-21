@@ -172,6 +172,14 @@ export async function GET() {
 
 Keep the token on the server. Do not send it to the browser.
 
+## Agent skill
+
+[`skills/vercel-analytics-query`](skills/vercel-analytics-query/SKILL.md) teaches a coding agent to use this package. The agent can then answer "how many visitors did my site get last week?" or write the code for you. To add it to Claude Code, Cursor, Codex or another agent:
+
+```bash
+npx skills add lookoutstats/vercel-analytics-api
+```
+
 ## All your projects on one screen
 
 [Lookout](https://lookoutstats.com) shows the Vercel Web Analytics of all your projects in one dashboard. It also has a TV mode, client share links and alerts. It reads the same API.
